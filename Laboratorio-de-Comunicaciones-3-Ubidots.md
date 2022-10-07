@@ -2,16 +2,16 @@
 
 # Marco Teórico
 
-#Esquema
+# Esquema
 
-#Materiales
+# Materiales
 
-#Propuesta
+# Propuesta
 
-#Resultados
+# Resultados
 
-#Conclusiones
+# Conclusiones
 
-#Referencias
+# Referencias
 
 
