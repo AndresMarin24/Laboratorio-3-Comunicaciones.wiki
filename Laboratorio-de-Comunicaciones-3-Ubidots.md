@@ -1,6 +1,11 @@
 **Elaborado por Sara María Sánchez Rey, Daniel Rodríguez Cuervo, Andres Juan Marin Contreras & Tatiana Valentina Vargas**
 
 # Marco Teórico
+Campo Magnético:
+Bobina de tesla:
+NTC:
+Sensor Hall:
+
 
 # Esquema
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/9a10de9c-8d1e-40eb-9576-34279dd2da8e.jpg)
