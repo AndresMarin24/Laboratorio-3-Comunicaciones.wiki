@@ -5,6 +5,8 @@ Campo Magnético:
 Bobina de tesla:
 NTC:
 Sensor Hall:
+Producción de energía por campo magnético:
+
 
 
 # Esquema
