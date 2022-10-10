@@ -7,8 +7,7 @@
 # Materiales
 
 # Propuesta
-
-# Resultados
+Se desea implementar el monitoreo de una planta electrica que genera un campo magnetico a traves de una bobina de tesla, pues este sistema es de cuidado puesto que se trabaja con alto voltaje y amperaje, alrededor de 50 voltios, es por ello se pretende monitorear la temperatura a traves de una NTC
 
 # Conclusiones
 
