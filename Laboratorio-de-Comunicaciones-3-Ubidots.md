@@ -1,12 +1,25 @@
 **Elaborado por Sara María Sánchez Rey, Daniel Rodríguez Cuervo, Andres Juan Marin Contreras & Tatiana Valentina Vargas**
 
 # Marco Teórico
-Campo Magnético:
-Bobina de tesla:
-NTC:
-Sensor Hall:
-Producción de energía por campo magnético:
 
+* **Bobina de tesla:** Se dice que es un dispositivo generador de ondas electromagnéticas que ante las grandes diferencias de potencial y bajo el principio de inducción mutua. Cabe destacar que dichos componentes son reconocidos por ser transformadores resonantes inventados por Nikola Tesla en 1891.
+
+  Por otra parte, se dice que este componente se encuentra compuesto por una fuente de alimentación, un condensador eléctrico, un transformador de bobina y un juego de electrodos para que la chispa salte a través del aire, cabe mencionar que para que el aire sea conductor se necesita romper esa barrera de la resistencia y esto se logra con mas de 30.000 voltios.
+
+  En cuanto a su funcionamiento, se observa que la bobina de Tesla funciona de forma tal que, a través de un disyuntor en el circuito de la sección del bobinado primario, permite e impide el paso de la corriente a través de dicho circuito, de tal forma que el condensador se somete a un proceso de carga y descarga permitiendo una corriente variante en el tiempo, de esta forma ante la corriente variante, se genera un campo magnético. Dado a que el número de espiras es mucho
+mayor en el bobinado secundario que en el primario, se consigue una tensión de la misma frecuencia pero mucho más alta, esto provoca que el aire se ionice y se produzcan las espectaculares descargas que son propias de la bobina de Tesla.[1]
+
+  ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_181203007.png)
+
+  Fig 1. Bobina de Tesla.[1]
+
+* **Campo Magnético:** 
+
+* **NTC:**
+
+* **Sensor Hall:**
+
+* **Producción de energía por campo magnético:**
 
 
 # Esquema
@@ -15,6 +28,9 @@ Producción de energía por campo magnético:
 Fig 9. Esquema de conexión.
 
 # Materiales
+A continuación se observa una tabla donde se expone el material necesario para la elaboración del laboratorio en donde se expresa cada material y la cantidad del mismo.
+
+
 
 # Propuesta
 Se desea implementar el monitoreo de una planta eléctrica que genera un campo magnético a través de una bobina de tesla, pues este sistema es de cuidado puesto que se trabaja con alto voltaje y amperaje, alrededor de 50 voltios a la entrada y alrededor de 30.000 voltios a la salida de la bobina de tesla que se ve reflejado cuando el aire se convierte conductor y se observa un pequeño rayo de plasma, es por ello se pretende monitorear la temperatura a través de una NTC.
@@ -23,8 +39,7 @@ Por otro lado, se adhiere un sensor de efecto hall para determinar si el circuit
 
 FOTO MONTAJE
 
-# Conclusiones
-
 # Referencias
+[1]. UCM. (s. f.). Bobina de Tesla. Universidad Complutense de Madrid. https://www.ucm.es/data/cont/docs/76-2013-07-11-29_Tesla_coil.pdf
 
 
