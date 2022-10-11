@@ -13,6 +13,7 @@ mayor en el bobinado secundario que en el primario, se consigue una tensión de 
 
   Fig 1. Bobina de Tesla.[2]
 
+
 * **Campo Magnético:** Un campo magnético es una magnitud vectorial la cual es generada por las corrientes eléctricas (carga puntual en movimiento o por una combinación de cargas en movimiento), en donde dicho fenómeno es determinado por la fuerza ejercida sobre las cargas en movimiento según la ley de fuerza de Lorentz, dicha fuerza se define de la siguiente manera:
 
   ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_183955002.png)
@@ -37,19 +38,41 @@ mayor en el bobinado secundario que en el primario, se consigue una tensión de 
   Dicha magnitud vectorial presenta una dirección la cual debe de cumplir con la regla de la mano derecha dependiendo de las cantidades vectoriales que lo componen. Su unidad en el sistema internacional es el Tesla (T), sin embargo, como tesla es una unidad demasiado grande, en muchas ocasiones se usa el Gauss, donde T=10.000Gauss.[5]
 
   ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_185713599.png)
+
   Fig 3. Campo magnético.[6]
 
-* **NTC:**
 
-* **Sensor Hall:**
+* **NTC:**Es un sensor de temperatura, el cual se presenta una resistencia variable a partir de la detección de cambio de temperatura por unas platillas de un termistor. En este tipo de sensor se identifica que, al aumentar la temperatura, disminuye la resistencia entre los terminales del termistor. Debido a dicho comportamiento se puede decir que el termistor NTC se comporta como un sensor resistivo cuya curva característica es exponencial, pero con la ventaja que
+dicho sensor permite un acondicionamiento optimo usando estrategias como divisores de voltaje, siendo este una opción de potenciómetro, para poder obtener un comportamiento linealizado entre la salida de voltaje y el valor de la resistencia ligado al cambio de temperaturas. Una de las principales desventajas es de la repetitividad de fabricación de estos ya que los parámetros de construcción no serán exactamente los mismos que los observados en el manual de operación(datasheet).[7]
 
-* **Producción de energía por campo magnético:**
+  ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_190320297.png) 
 
+  Fig 4. Sensor de temperatura NTC.[8]
+
+* **Sensor Hall:**  Se dice que es un transductor el cual brinda una salida de voltaje ante la presencia de un campo magnético, el cual a partir de dicha relación es posible determinar la medida de los campos magnéticos con corrientes continuas. Dichos sensores pueden ser de tipo análogo o digital, los primeros mencionados anteriormente son usualmente usados como sensores de proximidad y sensores de corriente, y los otros son usados como interruptores de límite o sensores de contacto. 
+
+  Adicionalmente, otra subdivisión de otros sensores son que se encuentran en lazo cerrado, pues son reconocidos por ser mas costosos pero poseen mayor precisión con una velocidad de respuesta superior. Seguidamente, aparecen los sensores de lazo abierto los cuales tienen mayores capacidades de recibir altas cargas de corriente para su medición y responden a frecuencia de una manera bastante efectiva.[9]
+
+  ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_191235279.png)
+ 
+  Fig 5. Sensor de efecto Hall KY-003.[10]
+
+
+* **Internet de las cosas (IoT):**Uno de los grandes sistemas de comunicación que permiten realizar procesos de automatización es el IoT o muy conocido como el internet de las cosas, es referido a los escenarios en los que la conectividad de red y la capacidad de cómputo se extienden a objetos o sensores de uso diario, reduciendo al mínimo la intervención humana. El internet de las cosas permite una conectividad omnipresente, la adopción generalizada de redes basadas en protocolo IP, la miniaturización y el surgimiento de la computación en la nube. Los modelos
+IoT utilizan diferentes modelos de conectividad, los cuales son cuatro principales,  Dispositivo- Dispositivo, Dispositivo a la nube, dispositivo a la puerta de enlace y el intercambio de datos al Back-end.[11]
+
+  Se dice que el IoT es un tema importante que poco a poco está tomando fuerza en las implementaciones a nivel industrial de la tecnología, la cual encarna en una amplia gama de productos, sistemas y sensores en red, que aprovechan los avances en la potencia de cálculo, la miniaturización de los componentes electrónicos y las interconexiones de red.
+
+ En la actualidad la idea de IoT está cada vez más cerca, creando la posibilidad de tener una red lo suficientemente amplia, formada por cualquier tipo de objetos, que se comuniquen entre ellos por medio de nodos de control, permitiendo la comunicación entre el usuario de internet y el internet en general, de forma tal que este pueda acceder a estos elementos en cualquier momento y lugar. Dentro del desarrollo de aplicaciones con IoT, estas se pueden clasificar de dos tipos según su retardo de transmisión. Inicialmente en cuanto al primer tipo corresponde a las tolerantes al retardo o DTA(delay-tolerant applications), donde no es crucial una respuesta casi instantánea de la variable a medir, por ejemplo los pronósticos del clima. Por otro lado, el segundo tipo corresponde a las sensibles al retardo o DSA(delay-sensitive applications), donde el tiempo de respuesta debe ser lo más rápido posible, ya que la precisión en las medidas será crucial, como lo es la monitorización en tiempo real de un equipo de atención médica.
+
+  ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_192350300.png)
+
+  Fig 6. Internet de las cosas (IoT).[13]
 
 # Esquema
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/9a10de9c-8d1e-40eb-9576-34279dd2da8e.jpg)
 
-Fig 9. Esquema de conexión.
+Fig 7. Esquema de conexión.
 
 # Materiales
 A continuación se observa una tabla donde se expone el material necesario para la elaboración del laboratorio en donde se expresa cada material y la cantidad del mismo.
@@ -76,7 +99,19 @@ FOTO MONTAJE
 
 [6]. Significados. "Significado de Campo magnético". Significados. https://www.significados.com/campo-magnetico/.
 
+[7].E. Gomez. "Cómo usar un Termistor NTC - Rincón Ingenieril". Rincón Ingenieril. https://www.rinconingenieril.es/como-usar-un-termistor-ntc/.
 
+[8]. Ingenieria Mecafenix. "Termistor sensor de temperatura (NTC Y PTC)". Ingeniería Mecafenix. https://www.ingmecafenix.com/automatizacion/termistor-sensor-temperatura/.
+
+[9]. Siriored. "Sensores efecto hall Colombia". Siriored - Soluciones de medición y control eléctrico. https://www.siriored.com/efecto-hall.html.
+
+[10]. Electronilab. "Sensor de Efecto Hall Magnético KY-003". Electronilab. https://electronilab.co/tienda/sensor-de-efecto-hall-magnetico-ky-003/.
+
+[11]. B. G. Prescornitoiu Dragos, "https://e-archivo.uc3m.es/bitstream/handle/10016/29810/TFG_Bogdan-Gheorghe_Prescornitoiu_Dragos_2019.pdf?sequence=1&isAllowed=y", 2018, Estudio y diseño de constelaciones de nanosatélites en el marco de las comunicaciones IoT, Madrid, España. [En línea]. Disponible: https://e-archivo.uc3m.es/bitstream/handle/10016/29810/TFG_Bogdan-Gheorghe_Prescornitoiu_Dragos_2019.pdf?sequence=1&amp;isAllowed=y
+
+[12]. K. Rose, S. Eldridge y L. Chapin, "LA INTERNET DE LAS COSAS— UNA BREVE RESEÑA", octubre de 2015, Internet Society (ISOC). [En línea]. Disponible: https://www.internetsociety.org/wp-content/uploads/2017/09/report-InternetOfThings-20160817-es-1.pdf
+
+[13]. Huawei. "IoT y el Impacto de la Transformación Digital - Comunidad Huawei Enterprise". Comunidad Huawei Enterprise. [https://forum.huawei.com/enterprise/es/iot-y-el-impacto-de-la-transformación-digital/thread/886273-100761](https://forum.huawei.com/enterprise/es/iot-y-el-impacto-de-la-transformaci%C3%B3n-digital/thread/886273-100761).
 
 
 
