@@ -77,6 +77,8 @@ Fig 7. Esquema de conexión.
 # Materiales
 A continuación se observa una tabla donde se expone el material necesario para la elaboración del laboratorio en donde se expresa cada material y la cantidad del mismo.
 
+![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_195053178.png)
+
 Fig 8. Tabla de materiales.
 
 # Propuesta
