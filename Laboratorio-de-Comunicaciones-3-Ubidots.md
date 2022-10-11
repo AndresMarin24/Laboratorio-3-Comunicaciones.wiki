@@ -42,7 +42,7 @@ mayor en el bobinado secundario que en el primario, se consigue una tensión de 
   Fig 3. Campo magnético.[6]
 
 
-* **NTC:**Es un sensor de temperatura, el cual se presenta una resistencia variable a partir de la detección de cambio de temperatura por unas platillas de un termistor. En este tipo de sensor se identifica que, al aumentar la temperatura, disminuye la resistencia entre los terminales del termistor. Debido a dicho comportamiento se puede decir que el termistor NTC se comporta como un sensor resistivo cuya curva característica es exponencial, pero con la ventaja que
+* **NTC:** Es un sensor de temperatura, el cual se presenta una resistencia variable a partir de la detección de cambio de temperatura por unas platillas de un termistor. En este tipo de sensor se identifica que, al aumentar la temperatura, disminuye la resistencia entre los terminales del termistor. Debido a dicho comportamiento se puede decir que el termistor NTC se comporta como un sensor resistivo cuya curva característica es exponencial, pero con la ventaja que
 dicho sensor permite un acondicionamiento optimo usando estrategias como divisores de voltaje, siendo este una opción de potenciómetro, para poder obtener un comportamiento linealizado entre la salida de voltaje y el valor de la resistencia ligado al cambio de temperaturas. Una de las principales desventajas es de la repetitividad de fabricación de estos ya que los parámetros de construcción no serán exactamente los mismos que los observados en el manual de operación(datasheet).[7]
 
   ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_190320297.png) 
@@ -58,12 +58,12 @@ dicho sensor permite un acondicionamiento optimo usando estrategias como divisor
   Fig 5. Sensor de efecto Hall KY-003.[10]
 
 
-* **Internet de las cosas (IoT):**Uno de los grandes sistemas de comunicación que permiten realizar procesos de automatización es el IoT o muy conocido como el internet de las cosas, es referido a los escenarios en los que la conectividad de red y la capacidad de cómputo se extienden a objetos o sensores de uso diario, reduciendo al mínimo la intervención humana. El internet de las cosas permite una conectividad omnipresente, la adopción generalizada de redes basadas en protocolo IP, la miniaturización y el surgimiento de la computación en la nube. Los modelos
+* **Internet de las cosas (IoT):** Uno de los grandes sistemas de comunicación que permiten realizar procesos de automatización es el IoT o muy conocido como el internet de las cosas, es referido a los escenarios en los que la conectividad de red y la capacidad de cómputo se extienden a objetos o sensores de uso diario, reduciendo al mínimo la intervención humana. El internet de las cosas permite una conectividad omnipresente, la adopción generalizada de redes basadas en protocolo IP, la miniaturización y el surgimiento de la computación en la nube. Los modelos
 IoT utilizan diferentes modelos de conectividad, los cuales son cuatro principales,  Dispositivo- Dispositivo, Dispositivo a la nube, dispositivo a la puerta de enlace y el intercambio de datos al Back-end.[11]
 
   Se dice que el IoT es un tema importante que poco a poco está tomando fuerza en las implementaciones a nivel industrial de la tecnología, la cual encarna en una amplia gama de productos, sistemas y sensores en red, que aprovechan los avances en la potencia de cálculo, la miniaturización de los componentes electrónicos y las interconexiones de red.
 
- En la actualidad la idea de IoT está cada vez más cerca, creando la posibilidad de tener una red lo suficientemente amplia, formada por cualquier tipo de objetos, que se comuniquen entre ellos por medio de nodos de control, permitiendo la comunicación entre el usuario de internet y el internet en general, de forma tal que este pueda acceder a estos elementos en cualquier momento y lugar. Dentro del desarrollo de aplicaciones con IoT, estas se pueden clasificar de dos tipos según su retardo de transmisión. Inicialmente en cuanto al primer tipo corresponde a las tolerantes al retardo o DTA(delay-tolerant applications), donde no es crucial una respuesta casi instantánea de la variable a medir, por ejemplo los pronósticos del clima. Por otro lado, el segundo tipo corresponde a las sensibles al retardo o DSA(delay-sensitive applications), donde el tiempo de respuesta debe ser lo más rápido posible, ya que la precisión en las medidas será crucial, como lo es la monitorización en tiempo real de un equipo de atención médica.
+  En la actualidad la idea de IoT está cada vez más cerca, creando la posibilidad de tener una red lo suficientemente amplia, formada por cualquier tipo de objetos, que se comuniquen entre ellos por medio de nodos de control, permitiendo la comunicación entre el usuario de internet y el internet en general, de forma tal que este pueda acceder a estos elementos en cualquier momento y lugar. Dentro del desarrollo de aplicaciones con IoT, estas se pueden clasificar de dos tipos según su retardo de transmisión. Inicialmente en cuanto al primer tipo corresponde a las tolerantes al retardo o DTA(delay-tolerant applications), donde no es crucial una respuesta casi instantánea de la variable a medir, por ejemplo los pronósticos del clima. Por otro lado, el segundo tipo corresponde a las sensibles al retardo o DSA(delay-sensitive applications), donde el tiempo de respuesta debe ser lo más rápido posible, ya que la precisión en las medidas será crucial, como lo es la monitorización en tiempo real de un equipo de atención médica.
 
   ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_192350300.png)
 
@@ -77,14 +77,22 @@ Fig 7. Esquema de conexión.
 # Materiales
 A continuación se observa una tabla donde se expone el material necesario para la elaboración del laboratorio en donde se expresa cada material y la cantidad del mismo.
 
-
+Fig 8. Tabla de materiales.
 
 # Propuesta
 Se desea implementar el monitoreo de una planta eléctrica que genera un campo magnético a través de una bobina de tesla, pues este sistema es de cuidado puesto que se trabaja con alto voltaje y amperaje, alrededor de 50 voltios a la entrada y alrededor de 30.000 voltios a la salida de la bobina de tesla que se ve reflejado cuando el aire se convierte conductor y se observa un pequeño rayo de plasma, es por ello se pretende monitorear la temperatura a través de una NTC.
 
 Por otro lado, se adhiere un sensor de efecto hall para determinar si el circuito se encuentra realmente encendido y se esta generando un campo magnético. Esto debido a que el campo magnético en exceso afecta a los seres humanos estimulando los nervios y músculos o afectar los procesos biológicos, por tanto es necesario determinar la intensidad del campo magnético a través de la medición de Teslas o Gauss y poder tener control tipo on-off de la planta. 
 
-FOTO MONTAJE
+![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_193410171.png)
+
+Fig 9. Montaje de la bobina de tesla.
+
+Finalmente, se pretende hacer una conexión IoT con ayuda de la plataforma Ubidots, para ello se utiliza la ESP32 Con módulo WIFI para así conectarse a través de wifi a Ubidots y poder enviar los datos allí, de esta manera se pretende lograr una comunicación estable y una versatilidad al poder controlar y monitorear la planta eléctrica a distancia. 
+
+![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_193740708.png)
+
+Fig 10. Información mostrada en Ubidots.
 
 # Referencias
 [1]. UCM. "Bobina de Tesla". Universidad Complutense de Madrid. https://www.ucm.es/data/cont/docs/76-2013-07-11-29_Tesla_coil.pdf.
