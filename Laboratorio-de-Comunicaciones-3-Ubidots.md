@@ -43,21 +43,20 @@
 
 * **LM35:** Es un sensor de temperatura que cuenta con una salida analógica donde con su lectura de voltaje se puede conocer la medición de esta variable ya que tiene una resolución de 10mV/°C. Es un sensor completamente lineal que puede utilizarse con un microcontrolador o con un multímetro para conocer el valor de su lectura. No necesita una calibración previa ni valor de offset, por lo tanto si se mide su voltaje de salida y se divide entre los 10mV que tiene de resolución, se podrá obtener el valor de la temperatura medida. [7] 
 
-  ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/sensor-de-temperatura-analogo-lm35.jpg) 
+  ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen1.jpg) 
 
   Fig 4. Sensor de temperatura LM35.[8]
 
-* **Sensor Hall:**  Es un transductor el cual brinda una salida de voltaje ante la presencia de un campo magnético, el cual a partir de dicha relación es posible determinar la medida de los campos magnéticos con corrientes continuas. Dichos sensores pueden ser de tipo análogo o digital, los primeros mencionados anteriormente son usualmente usados como sensores de proximidad y sensores de corriente, y los otros son usados como interruptores de límite o sensores de contacto. 
+* **Sensor de Efecto Hall:**  Es un transductor el cual brinda una salida de voltaje ante la presencia de un campo magnético, donde a partir de dicha relación es posible determinar la medida de los campos magnéticos con corrientes continuas. Dichos sensores pueden ser de tipo análogo o digital, los primeros mencionados anteriormente son usualmente usados como sensores de proximidad y sensores de corriente, y los otros son usados como interruptores de límite o sensores de contacto. 
 
-  Adicionalmente, otra subdivisión de otros sensores son que se encuentran en lazo cerrado, pues son reconocidos por ser mas costosos pero poseen mayor precisión con una velocidad de respuesta superior. Seguidamente, aparecen los sensores de lazo abierto los cuales tienen mayores capacidades de recibir altas cargas de corriente para su medición y responden a frecuencia de una manera bastante efectiva.[9]
+  Adicionalmente, otra subdivisión de estos sensores son los que se encuentran en lazo cerrado, pues son reconocidos por ser mas costosos pero poseen mayor precisión con una velocidad de respuesta superior. Seguidamente, aparecen los sensores de lazo abierto los cuales tienen mayores capacidades de recibir altas cargas de corriente para su medición y responden a frecuencia de una manera bastante efectiva.[9]
 
   ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_191235279.png)
  
   Fig 5. Sensor de efecto Hall KY-003.[10]
 
 
-* **Internet de las cosas (IoT):** Uno de los grandes sistemas de comunicación que permiten realizar procesos de automatización es el IoT o muy conocido como el internet de las cosas, es referido a los escenarios en los que la conectividad de red y la capacidad de cómputo se extienden a objetos o sensores de uso diario, reduciendo al mínimo la intervención humana. El internet de las cosas permite una conectividad omnipresente, la adopción generalizada de redes basadas en protocolo IP, la miniaturización y el surgimiento de la computación en la nube. Los modelos
-IoT utilizan diferentes modelos de conectividad, los cuales son cuatro principales,  Dispositivo- Dispositivo, Dispositivo a la nube, dispositivo a la puerta de enlace y el intercambio de datos al Back-end.[11]
+* **Internet de las cosas (IoT):** Uno de los grandes sistemas de comunicación que permiten realizar procesos de automatización es el IoT o muy conocido como el internet de las cosas, es referido a los escenarios en los que la conectividad de red y la capacidad de cómputo se extienden a objetos o sensores de uso diario, reduciendo al mínimo la intervención humana. El internet de las cosas permite una conectividad omnipresente, la adopción generalizada de redes basadas en protocolo IP, la miniaturización y el surgimiento de la computación en la nube. Los modelos IoT utilizan diferentes modelos de conectividad, los cuales son cuatro principales,  Dispositivo- Dispositivo, Dispositivo a la nube, dispositivo a la puerta de enlace y el intercambio de datos al Back-end.[11]
 
   Se dice que el IoT es un tema importante que poco a poco está tomando fuerza en las implementaciones a nivel industrial de la tecnología, la cual encarna en una amplia gama de productos, sistemas y sensores en red, que aprovechan los avances en la potencia de cálculo, la miniaturización de los componentes electrónicos y las interconexiones de red.
 
@@ -109,7 +108,7 @@ Fig 10. Información mostrada en Ubidots.
 
 [7]. Hetpro Store. "LM35 – El sensor de temperatura más popular". Hepro-Store. https://hetpro-store.com/TUTORIALES/lm35/.
 
-[8]. Ingenieria Mecafenix. "Termistor sensor de temperatura (NTC Y PTC)". Ingeniería Mecafenix. https://www.ingmecafenix.com/automatizacion/termistor-sensor-temperatura/.
+[8]. BigTronica. "Sensor de Temperatura Análogo LM35". BigTronica. https://www.bigtronica.com/sensores/temperatura/359-sensor-de-temperatura-analogo-lm35-5053212003593.html.
 
 [9]. Siriored. "Sensores efecto hall Colombia". Siriored - Soluciones de medición y control eléctrico. https://www.siriored.com/efecto-hall.html.
 
