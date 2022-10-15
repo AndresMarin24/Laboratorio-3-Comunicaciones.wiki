@@ -2,37 +2,36 @@
 
 # Marco Teórico
 
-* **Bobina de tesla:** Se dice que es un dispositivo generador de ondas electromagnéticas que ante las grandes diferencias de potencial y bajo el principio de inducción mutua. Cabe destacar que dichos componentes son reconocidos por ser transformadores resonantes inventados por Nikola Tesla en 1891.
+* **Bobina de tesla:** Es un dispositivo generador de ondas electromagnéticas que ante las grandes diferencias de potencial a altas frecuencias, logra ionizar el aire y así transmitir energía sin necesidad de conductores. Este tipo de Bobinas tambien son conocidas por ser transformadores resonantes inventados por Nikola Tesla en 1891.
 
-  Por otra parte, se dice que este componente se encuentra compuesto por una fuente de alimentación, un condensador eléctrico, un transformador de bobina y un juego de electrodos para que la chispa salte a través del aire, cabe mencionar que para que el aire sea conductor se necesita romper esa barrera de la resistencia y esto se logra con mas de 30.000 voltios.
+  Por otra parte, este componente se encuentra compuesto por una fuente de alimentación, un condensador eléctrico, un transformador de bobina y un juego de electrodos para que la chispa salte a través del aire, cabe mencionar que para que el aire sea conductor se necesita romper esa barrera de la resistencia y esto se logra con mas de 30.000 voltios.
 
-  En cuanto a su funcionamiento, se observa que la bobina de Tesla funciona de forma tal que, a través de un disyuntor en el circuito de la sección del bobinado primario, permite e impide el paso de la corriente a través de dicho circuito, de tal forma que el condensador se somete a un proceso de carga y descarga permitiendo una corriente variante en el tiempo, de esta forma ante la corriente variante, se genera un campo magnético. Dado a que el número de espiras es mucho
-mayor en el bobinado secundario que en el primario, se consigue una tensión de la misma frecuencia pero mucho más alta, esto provoca que el aire se ionice y se produzcan las espectaculares descargas que son propias de la bobina de Tesla.[1]
+  En cuanto a su funcionamiento, se observa que la bobina de Tesla funciona de forma tal que, a través de un disyuntor en el circuito de la sección del bobinado primario, permite e impide el paso de la corriente a través de dicho circuito, de tal forma que el condensador se somete a un proceso de carga y descarga permitiendo una corriente variante en el tiempo, de esta forma ante la corriente variante, se genera un campo magnético. Dado a que el número de espiras es mucho mayor en el bobinado secundario que en el primario, se consigue una tensión de la misma frecuencia pero mucho más alta, esto provoca que el aire se ionice y se produzcan las espectaculares descargas que son propias de la bobina de Tesla.[1]
 
   ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_181203007.png)
 
   Fig 1. Bobina de Tesla.[2]
 
 
-* **Campo Magnético:** Un campo magnético es una magnitud vectorial la cual es generada por las corrientes eléctricas (carga puntual en movimiento o por una combinación de cargas en movimiento), en donde dicho fenómeno es determinado por la fuerza ejercida sobre las cargas en movimiento según la ley de fuerza de Lorentz, dicha fuerza se define de la siguiente manera:
+* **Campo Magnético:** Un campo magnético es una magnitud vectorial la cual es generada por las corrientes eléctricas (carga puntual en movimiento o por una combinación de cargas en movimiento). El campo magnético crea fuerzas las cuales atraen o repelen, y está determinada por la fuerza ejercida sobre las cargas en movimiento según la ley de fuerza de Lorentz, dicha fuerza se define de la siguiente manera:
 
   ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_183955002.png)
 
-  Cabe mencionar que la fuerza de Lorentz está compuesta por una componente de fuerza eléctrica y una componente de una fuerza magnética en donde, al realizar el análisis de dicha fuerza de Lorentz, se sabe que la fuerza eléctrica es recta. Por lo tanto, su dirección es la del campo eléctrico si la carga es positiva, sin embargo, la dirección de la parte magnética está dada por la conocida regla de la mano derecha.[3]
+  La fuerza de Lorentz está compuesta por una componente de fuerza eléctrica y una componente de una fuerza magnética en donde, al realizar el análisis de dicha fuerza de Lorentz, se sabe que la fuerza eléctrica es perpendicular a la magnética. Por lo tanto, la fuerza resultante es perpendicular al plando que la fuerza magnética y eléctrica forman. Con la regla se la mano derecha podemos conocer su dirección.[3]
 
   ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_184304520.png)
 
-  Fig 2. Regla de la mano derecha para dirección del campo magnético.[4]
+  Fig 2. Regla de la mano derecha para dirección de la Fuerza de Lorentz.[4]
 
-  Por otra parte, se dice que simbológicamente el campo magnético se denota por la letra 𝐵⃗ indicando su característica de vector, en donde se emplea la siguiente fórmula para determinar su comportamiento:
+  Por otra parte, simbólicamente el campo magnético se denota por la letra 𝐵⃗ indicando su característica de vector, en donde se emplea la siguiente fórmula para determinar su comportamiento:
 
   ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_184701380.png)
 
   En donde:
-  * 𝑞 es la carga creadora del campo.
-  * 𝑣⃗ es la velocidad de dicha carga.
-  * 𝑟 es la distancia desde el punto donde se encuentra la carga hasta el punto P donde se está calculando el campo.
-  * 𝑢⃗𝑟 es un vector unitario que va desde el punto donde se encuentra la carga hacia el punto donde se calcula el campo.
+  * 𝑞 es la carga creadora del campo
+  * 𝑣⃗ es la velocidad de dicha carga
+  * 𝑟 es la distancia desde el punto donde se encuentra la carga hasta el punto P donde se está calculando el campo
+  * 𝑢⃗𝑟 es un vector unitario que va desde el punto donde se encuentra la carga hacia el punto donde se calcula el campo
   *𝜇0 es una constante denominada permeabilidad del espacio libre. Su valor en el Sistema Internacional es μ0 = 4π 10-7 T m/A
 
   Dicha magnitud vectorial presenta una dirección la cual debe de cumplir con la regla de la mano derecha dependiendo de las cantidades vectoriales que lo componen. Su unidad en el sistema internacional es el Tesla (T), sin embargo, como tesla es una unidad demasiado grande, en muchas ocasiones se usa el Gauss, donde T=10.000Gauss.[5]
@@ -42,7 +41,7 @@ mayor en el bobinado secundario que en el primario, se consigue una tensión de 
   Fig 3. Campo magnético.[6]
 
 
-* **NTC:** Es un sensor de temperatura, el cual se presenta una resistencia variable a partir de la detección de cambio de temperatura por unas platillas de un termistor. En este tipo de sensor se identifica que, al aumentar la temperatura, disminuye la resistencia entre los terminales del termistor. Debido a dicho comportamiento se puede decir que el termistor NTC se comporta como un sensor resistivo cuya curva característica es exponencial, pero con la ventaja que
+* **LM35:** Es un sensor de temperatura, el cual se presenta una resistencia variable a partir de la detección de cambio de temperatura por unas platillas de un termistor. En este tipo de sensor se identifica que, al aumentar la temperatura, disminuye la resistencia entre los terminales del termistor. Debido a dicho comportamiento se puede decir que el termistor NTC se comporta como un sensor resistivo cuya curva característica es exponencial, pero con la ventaja que
 dicho sensor permite un acondicionamiento optimo usando estrategias como divisores de voltaje, siendo este una opción de potenciómetro, para poder obtener un comportamiento linealizado entre la salida de voltaje y el valor de la resistencia ligado al cambio de temperaturas. Una de las principales desventajas es de la repetitividad de fabricación de estos ya que los parámetros de construcción no serán exactamente los mismos que los observados en el manual de operación(datasheet).[7]
 
   ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_190320297.png) 
