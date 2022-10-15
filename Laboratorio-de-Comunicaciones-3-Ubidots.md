@@ -67,7 +67,7 @@
   Fig 6. Internet de las cosas (IoT).[13]
 
 # Esquema
-![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/9a10de9c-8d1e-40eb-9576-34279dd2da8e.jpg)
+![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen2.jpg)
 
 Fig 7. Esquema de conexión.
 
