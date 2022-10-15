@@ -17,7 +17,7 @@
 
   ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_183955002.png)
 
-  La fuerza de Lorentz está compuesta por una componente de fuerza eléctrica y una componente de una fuerza magnética en donde, al realizar el análisis de dicha fuerza de Lorentz, se sabe que la fuerza eléctrica es perpendicular a la magnética. Por lo tanto, la fuerza resultante es perpendicular al plando que la fuerza magnética y eléctrica forman. Con la regla se la mano derecha podemos conocer su dirección.[3]
+  La fuerza de Lorentz está compuesta por una componente de fuerza eléctrica y una componente de una fuerza magnética en donde, al realizar el análisis de dicha fuerza de Lorentz, se sabe que la fuerza eléctrica es perpendicular a la magnética. Por lo tanto, la fuerza resultante es perpendicular al plano que la fuerza magnética y eléctrica forman. Con la regla se la mano derecha podemos conocer su dirección.[3]
 
   ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_184304520.png)
 
@@ -41,14 +41,13 @@
   Fig 3. Campo magnético.[6]
 
 
-* **LM35:** Es un sensor de temperatura, el cual se presenta una resistencia variable a partir de la detección de cambio de temperatura por unas platillas de un termistor. En este tipo de sensor se identifica que, al aumentar la temperatura, disminuye la resistencia entre los terminales del termistor. Debido a dicho comportamiento se puede decir que el termistor NTC se comporta como un sensor resistivo cuya curva característica es exponencial, pero con la ventaja que
-dicho sensor permite un acondicionamiento optimo usando estrategias como divisores de voltaje, siendo este una opción de potenciómetro, para poder obtener un comportamiento linealizado entre la salida de voltaje y el valor de la resistencia ligado al cambio de temperaturas. Una de las principales desventajas es de la repetitividad de fabricación de estos ya que los parámetros de construcción no serán exactamente los mismos que los observados en el manual de operación(datasheet).[7]
+* **LM35:** Es un sensor de temperatura que cuenta con una salida analógica donde con su lectura de voltaje se puede conocer la medición de esta variable ya que tiene una resolución de 10mV/°C. Es un sensor completamente lineal que puede utilizarse con un microcontrolador o con un multímetro para conocer el valor de su lectura. No necesita una calibración previa ni valor de offset, por lo tanto si se mide su voltaje de salida y se divide entre los 10mV que tiene de resolución, se podrá obtener el valor de la temperatura medida. [7] 
 
   ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_190320297.png) 
 
-  Fig 4. Sensor de temperatura NTC.[8]
+  Fig 4. Sensor de temperatura LM35.[8]
 
-* **Sensor Hall:**  Se dice que es un transductor el cual brinda una salida de voltaje ante la presencia de un campo magnético, el cual a partir de dicha relación es posible determinar la medida de los campos magnéticos con corrientes continuas. Dichos sensores pueden ser de tipo análogo o digital, los primeros mencionados anteriormente son usualmente usados como sensores de proximidad y sensores de corriente, y los otros son usados como interruptores de límite o sensores de contacto. 
+* **Sensor Hall:**  Es un transductor el cual brinda una salida de voltaje ante la presencia de un campo magnético, el cual a partir de dicha relación es posible determinar la medida de los campos magnéticos con corrientes continuas. Dichos sensores pueden ser de tipo análogo o digital, los primeros mencionados anteriormente son usualmente usados como sensores de proximidad y sensores de corriente, y los otros son usados como interruptores de límite o sensores de contacto. 
 
   Adicionalmente, otra subdivisión de otros sensores son que se encuentran en lazo cerrado, pues son reconocidos por ser mas costosos pero poseen mayor precisión con una velocidad de respuesta superior. Seguidamente, aparecen los sensores de lazo abierto los cuales tienen mayores capacidades de recibir altas cargas de corriente para su medición y responden a frecuencia de una manera bastante efectiva.[9]
 
@@ -108,7 +107,7 @@ Fig 10. Información mostrada en Ubidots.
 
 [6]. Significados. "Significado de Campo magnético". Significados. https://www.significados.com/campo-magnetico/.
 
-[7].E. Gomez. "Cómo usar un Termistor NTC - Rincón Ingenieril". Rincón Ingenieril. https://www.rinconingenieril.es/como-usar-un-termistor-ntc/.
+[7]. Hetpro Store. "LM35 – El sensor de temperatura más popular". Hepro-Store. https://hetpro-store.com/TUTORIALES/lm35/.
 
 [8]. Ingenieria Mecafenix. "Termistor sensor de temperatura (NTC Y PTC)". Ingeniería Mecafenix. https://www.ingmecafenix.com/automatizacion/termistor-sensor-temperatura/.
 
