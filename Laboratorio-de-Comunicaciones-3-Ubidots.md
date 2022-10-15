@@ -97,11 +97,11 @@ Para utilizar ubidots como plataforma que envia valores a la ESP para tomar deci
 
 Fig 10. Información mostrada en Ubidots.
 
-#Resultados
+# Resultados
 
 
 
-#Conclusiones
+# Conclusiones
 
 
 # Referencias
