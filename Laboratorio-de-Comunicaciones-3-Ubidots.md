@@ -74,12 +74,12 @@ Fig 7. Esquema de conexión.
 # Materiales
 A continuación se observa una tabla donde se expone el material necesario para la elaboración del laboratorio en donde se expresa cada material y la cantidad del mismo.
 
-![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_195053178.png)
+![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen4.png)
 
 Fig 8. Tabla de materiales.
 
 # Propuesta
-Se desea implementar el monitoreo de una planta eléctrica que genera un campo magnético a través de una bobina de tesla, pues este sistema es de cuidado puesto que se trabaja con alto voltaje y amperaje, alrededor de 50 voltios a la entrada y alrededor de 30.000 voltios a la salida de la bobina de tesla que se ve reflejado cuando el aire se convierte conductor y se observa un pequeño rayo de plasma, es por ello se pretende monitorear la temperatura a través de una NTC.
+Se desea implementar el monitoreo de una planta eléctrica que genera un campo magnético a través de una bobina de tesla, pues este sistema es de cuidado puesto que se trabaja con alto voltaje y amperaje, alrededor de 50 voltios a la entrada y alrededor de 30.000 voltios a la salida de la bobina de tesla que se ve reflejado cuando el aire se convierte conductor y se observa un pequeño rayo de plasma, es por ello se pretende monitorear la temperatura a través de un sensor de temperatura LM35.
 
 Por otro lado, se adhiere un sensor de efecto hall para determinar si el circuito se encuentra realmente encendido y se esta generando un campo magnético. Esto debido a que el campo magnético en exceso afecta a los seres humanos estimulando los nervios y músculos o afectar los procesos biológicos, por tanto es necesario determinar la intensidad del campo magnético a través de la medición de Teslas o Gauss y poder tener control tipo on-off de la planta. 
 
@@ -92,6 +92,8 @@ Finalmente, se pretende hacer una conexión IoT con ayuda de la plataforma Ubido
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_193740708.png)
 
 Fig 10. Información mostrada en Ubidots.
+
+
 
 # Referencias
 [1]. UCM. "Bobina de Tesla". Universidad Complutense de Madrid. https://www.ucm.es/data/cont/docs/76-2013-07-11-29_Tesla_coil.pdf.
