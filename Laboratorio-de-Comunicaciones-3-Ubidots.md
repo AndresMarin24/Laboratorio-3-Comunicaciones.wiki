@@ -79,7 +79,7 @@ A continuación se observa una tabla donde se expone el material necesario para 
 Fig 8. Tabla de materiales.
 
 # Propuesta
-Se desea implementar el monitoreo de una planta eléctrica que genera un campo magnético a través de una bobina de tesla, pues este sistema es de cuidado puesto que se trabaja con alto voltaje y amperaje, alrededor de 50 voltios a la entrada y alrededor de 30.000 voltios a la salida de la bobina de tesla que se ve reflejado cuando el aire se convierte conductor y se observa un pequeño rayo de plasma, es por ello se pretende monitorear la temperatura a través de un sensor de temperatura LM35.
+Se desea implementar el monitoreo de una planta eléctrica que genera un campo magnético a través de una bobina de tesla, pues este sistema es de cuidado puesto que se trabaja con alto voltaje y amperaje, alrededor de 50 voltios a la entrada y alrededor de 30.000 voltios a la salida de la bobina de tesla, que se ve reflejado cuando el aire se convierte conductor y se observa un pequeño rayo de plasma, es por esto que se pretende monitorear la temperatura a través de un sensor de temperatura LM35.
 
 Por otro lado, se adhiere un sensor de efecto hall para determinar si el circuito se encuentra realmente encendido y se esta generando un campo magnético. Esto debido a que el campo magnético en exceso afecta a los seres humanos estimulando los nervios y músculos o afectar los procesos biológicos, por tanto es necesario determinar la intensidad del campo magnético a través de la medición de Teslas o Gauss y poder tener control tipo on-off de la planta. 
 
@@ -87,7 +87,11 @@ Por otro lado, se adhiere un sensor de efecto hall para determinar si el circuit
 
 Fig 9. Montaje de la bobina de tesla.
 
-Finalmente, se pretende hacer una conexión IoT con ayuda de la plataforma Ubidots, para ello se utiliza la ESP32 Con módulo WIFI para así conectarse a través de wifi a Ubidots y poder enviar los datos allí, de esta manera se pretende lograr una comunicación estable y una versatilidad al poder controlar y monitorear la planta eléctrica a distancia. 
+Finalmente, se pretende hacer una conexión IoT con ayuda de la plataforma Ubidots, para ello se utiliza la ESP32 con módulo WIFI para así conectarse a través de wifi a Ubidots y poder enviar los datos allí, de esta manera se pretende lograr una comunicación estable y una versatilidad al poder controlar y monitorear la planta eléctrica a distancia. Se van a poder visualizar los valores de la magnitud del campo eléctrico, la temperatura de la planta, y el tiempo que ha transcurrido desde que se encendió la bobina.
+
+Tambien se va a realizar la conexión desde una ESP32 a un bot de telegram, para que así, el bot envie la notificación a los que circulen la zona, para avisar que el campo magnetico se encuentra en altos niveles, y por lo tanto es peligroso circular por la zona. 
+
+Para utilizar ubidots como plataforma que envia valores a la ESP para tomar deciciones, se va controlar un semáforo desde ubidots para indicar con el color verde, si el dueño de la planta permite que sea circulada, amarillo si es solo para personal autorizado, y rojo para que nadie circule, este indicador va permite desde la distancia enviar una alerta para conocer qyue tan peligroso es el campo magnético de la bobina.
 
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_193740708.png)
 
