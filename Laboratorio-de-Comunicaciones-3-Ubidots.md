@@ -43,7 +43,7 @@
 
 * **LM35:** Es un sensor de temperatura que cuenta con una salida analógica donde con su lectura de voltaje se puede conocer la medición de esta variable ya que tiene una resolución de 10mV/°C. Es un sensor completamente lineal que puede utilizarse con un microcontrolador o con un multímetro para conocer el valor de su lectura. No necesita una calibración previa ni valor de offset, por lo tanto si se mide su voltaje de salida y se divide entre los 10mV que tiene de resolución, se podrá obtener el valor de la temperatura medida. [7] 
 
-  ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_190320297.png) 
+  ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/sensor-de-temperatura-analogo-lm35.jpg) 
 
   Fig 4. Sensor de temperatura LM35.[8]
 
