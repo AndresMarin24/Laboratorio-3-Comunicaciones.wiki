@@ -109,7 +109,9 @@ Para el LM35 se sabe que la medición es de 10mV/°C, por lo tanto con el valor 
 
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/IM3.jpg)
 
-valores sensores.
+
+
+![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/WhatsApp%20Image%202022-10-16%20at%2011.29.12%20AM.jpeg)
 
 ubidots lectura de datos.
 
