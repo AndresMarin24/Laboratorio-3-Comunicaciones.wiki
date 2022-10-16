@@ -107,7 +107,7 @@ El microcontrolador utilizado tambien recibe la señal del campomagenético con 
 
 Para el LM35 se sabe que la medición es de 10mV/°C, por lo tanto con el valor del ADC se convierte a una lectura de voktaje multiplicando su lectura por 3.3V y dividiendolo entre 4095 que es la resolución del ADC. Con el valor en voltaje se puede dividir entre 10mV para así obtener la cantidad de grados centígrados. Al dividir sobre 10mV es como multiplicar este valor por 100. La ecuación utilizada se muestra a continuación.
 
-![] (https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/IM3.jpg)
+![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/IM3.jpg)
 
 valores sensores.
 
