@@ -99,6 +99,23 @@ Fig 10. Información mostrada en Ubidots.
 
 # Resultados
 
+En esta práctica de laboratorio en primer lugar se logró desarrollar una bobina de tesla, la cual funciona correctamente generando un campo magnético a su al rededor. Se pudo comprobar la presencia de este al encnderla y acercar un bobillo al campo magnético, donde se podia ver que este se encendia sin necesidad de conectarse. Al ser de bajo consumo este bombillo, cuando se acercaba al campo magnético, este se encendia. Otra forma en la que se comprobó esta presencia de campo fue al encender el oscioloscopio y acercarlo a la bobina, ya que este arrojaba una señal con la presencia de campo magnético. Igualmente con el sensor de Efecto Hall se midió este campo, el cual se podia percibir aproximadamente a un radio de 15cm. Tambien se pudo observar que al acercar un objeto metálico a la bobina se obtenia un rayo, lo cual indica que el aire se ioniza y por lo tanto se llega a un voltaje superior a los 30.000 Voltios, que es el momento en el cual se puede percibir este fenómeno. 
+
+Para encender y apagar esta planta se conectó un relé el cual se controla con el pin 2 de la tarjeta ESP32. En la programación de este
+
+El microcontrolador utilizado tambien recibe la señal del campomagenético con el sensor de efecto hall, y se mide la temperatura con un LM35. Ambos sensores tienen salida analógica, por lo tanto, su medición se recibe como una variación de voltaje que posteriormente se traduce a las unidades correspondientes. Para la lectura de los ADC hay que saber que esta tarjeta trabaja con una resolución de 12 bits, e igualmente su voltaje máximo de lectura es de 3.3V. Sabiendo esto se procede evaluar la lectura de los ADC para saber la magnitud leida de los sensores. 
+
+Para el LM35 se sabe que la medición es de 10mV/°C, por lo tanto con el valor del ADC se convierte a una lectura de voktaje multiplicando su lectura por 3.3V y dividiendolo entre 4095 que es la resolución del ADC. Con el valor en voltaje se puede dividir entre 10mV para así obtener la cantidad de grados centígrados. Al dividir sobre 10mV es como multiplicar este valor por 100. La ecuación utilizada se muestra a continuación.
+
+![] (https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/IM3.jpg)
+
+valores sensores.
+
+ubidots lectura de datos.
+
+ubidots recibir datos, semaforo y botones.
+
+telegram
 
 
 # Conclusiones
