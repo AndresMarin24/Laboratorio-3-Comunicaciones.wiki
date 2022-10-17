@@ -117,7 +117,7 @@ Fig 12. Regresión Sensor de Efecto Hall. [14]
 
 A partir de esta gráfica se toman 3 puntos y se grafican en excel para así tener la ecuación que describe su comportamiento. Esta ecuación obtenida se usa a partir de la lectura en voltaje obtenida por el ADC del sensor. Por lo tanto se aplica después de convertir el valor entregado por el ADC a voltios.
 
-![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen5.png)
+![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen6.png)
 
 ubidots lectura de datos.
 
