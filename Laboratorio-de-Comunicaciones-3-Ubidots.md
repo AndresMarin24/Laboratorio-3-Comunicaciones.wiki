@@ -119,7 +119,25 @@ A partir de esta gráfica se toman 3 puntos y se grafican en excel para así ten
 
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen6.png)
 
-ubidots lectura de datos.
+Fig 13. Ecuación Sensor de Efecto Hall.
+
+Una vez se tienen los sensores caracterizados, se procede a realizar la conexión de la tarjeta ESP32 con Ubidots. Para esto lo primero que se realizó fue la descarga de una libreria para realizar el enlace llamada "UbidotsEsp32Mqtt.h". Posteriormente se debe realizar la creación de un tablero en Ubidots para así obtener el token y el nombre del archivo. Con esto se procede a conectar la tarjeta al WIFI y se declaran la variables que se van a utilizar. Tenemos 6 variables, las cuales 3 son para el envio de datos desde la tarjeta a Ubidots, y las otras 3 son para la recepción de datos. 
+
+![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen7.png)
+
+Fig 14. Configuración Ubidots ESP32.
+
+Para el envio de datos, en ubidots se deben crear las variables y luego se deben asignar a la ventana donde se quieren mostrar. Este mismo nombre de las variables es el cual se pone en su configuración de la tarjeta. Y luego al tener los valores a enviar, se asignan desde el microcontrolador a cada variable y luego se publican en Ubidos como se muestra a continuación:
+
+![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen8.png)
+
+Fig 15. Enviar Datos a Ubidots.
+
+En la siguiente figura se puede ver como se mandan los valores a Ubidots correctamente. Tambien se puede ver que Ubidots permite modificar la forma de visualizar los datos según las variables, por ejemplo para mostrar la temperatura, se muestra un termómetro y su valor correspondiente. 
+
+![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen9.png)
+
+Fig 16. Interfaz Ubidots.
 
 ubidots recibir datos, semaforo y botones.
 
