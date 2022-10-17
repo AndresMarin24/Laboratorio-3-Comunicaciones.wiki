@@ -2,7 +2,7 @@
 
 # Marco Teórico
 
-* **Bobina de tesla:** Es un dispositivo generador de ondas electromagnéticas que ante las grandes diferencias de potencial a altas frecuencias, logra ionizar el aire y así transmitir energía sin necesidad de conductores. Este tipo de Bobinas tambien son conocidas por ser transformadores resonantes inventados por Nikola Tesla en 1891.
+* **Bobina de Tesla:** Es un dispositivo generador de ondas electromagnéticas que ante las grandes diferencias de potencial a altas frecuencias, logra ionizar el aire y así transmitir energía sin necesidad de conductores. Este tipo de Bobinas tambien son conocidas por ser transformadores resonantes inventados por Nikola Tesla en 1891.
 
   Por otra parte, este componente se encuentra compuesto por una fuente de alimentación, un condensador eléctrico, un transformador de bobina y un juego de electrodos para que la chispa salte a través del aire, cabe mencionar que para que el aire sea conductor se necesita romper esa barrera de la resistencia y esto se logra con mas de 30.000 voltios.
 
