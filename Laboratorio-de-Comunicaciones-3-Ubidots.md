@@ -4,7 +4,7 @@
 
 * **Bobina de Tesla:** Es un dispositivo generador de ondas electromagnéticas que ante las grandes diferencias de potencial a altas frecuencias, logra ionizar el aire y así transmitir energía sin necesidad de conductores. Este tipo de Bobinas tambien son conocidas por ser transformadores resonantes inventados por Nikola Tesla en 1891.
 
-  Por otra parte, este componente se encuentra compuesto por una fuente de alimentación, un condensador eléctrico, un transformador de bobina y un juego de electrodos para que la chispa salte a través del aire, cabe mencionar que para que el aire sea conductor se necesita romper esa barrera de la resistencia y esto se logra con mas de 30.000 voltios.
+  Por otra parte, este componente se encuentra compuesto por una fuente de alimentación, un condensador eléctrico, un transformador de bobina y un juego de electrodos para que la chispa salte a través del aire, cabe mencionar que para que el aire sea conductor se necesita romper esa barrera de la resistencia y esto se logra con más de 30.000 voltios.
 
   En cuanto a su funcionamiento, se observa que la bobina de Tesla funciona de forma tal que, a través de un disyuntor en el circuito de la sección del bobinado primario, permite e impide el paso de la corriente a través de dicho circuito, de tal forma que el condensador se somete a un proceso de carga y descarga permitiendo una corriente variante en el tiempo, de esta forma ante la corriente variante, se genera un campo magnético. Dado a que el número de espiras es mucho mayor en el bobinado secundario que en el primario, se consigue una tensión de la misma frecuencia pero mucho más alta, esto provoca que el aire se ionice y se produzcan las espectaculares descargas que son propias de la bobina de Tesla.[1]
 
@@ -47,16 +47,16 @@
 
   Fig 4. Sensor de temperatura LM35.[8]
 
-* **Sensor de Efecto Hall:**  Es un transductor el cual brinda una salida de voltaje ante la presencia de un campo magnético, donde a partir de dicha relación es posible determinar la medida de los campos magnéticos con corrientes continuas. Dichos sensores pueden ser de tipo análogo o digital, los primeros mencionados anteriormente son usualmente usados como sensores de proximidad y sensores de corriente, y los otros son usados como interruptores de límite o sensores de contacto. 
+* **Sensor de Efecto Hall:**  Es un transductor el cual brinda una salida de voltaje ante la presencia de un campo magnético, donde a partir de dicha relación es posible determinar la medida de los campos magnéticos con corrientes continuas. Dichos sensores pueden ser de tipo análogo o digital, los primeros mencionados anteriormente son usualmente utilizados como sensores de proximidad y sensores de corriente, y los otros son usados como interruptores de límite o sensores de contacto. 
 
-  Adicionalmente, otra subdivisión de estos sensores son los que se encuentran en lazo cerrado, pues son reconocidos por ser mas costosos pero poseen mayor precisión con una velocidad de respuesta superior. Seguidamente, aparecen los sensores de lazo abierto los cuales tienen mayores capacidades de recibir altas cargas de corriente para su medición y responden a frecuencia de una manera bastante efectiva.[9]
+  Adicionalmente, otra subdivisión de estos sensores son los que se encuentran en lazo cerrado, pues son reconocidos por ser más costosos pero poseen mayor precisión con una velocidad de respuesta superior. Seguidamente, aparecen los sensores de lazo abierto los cuales tienen mayores capacidades de recibir altas cargas de corriente para su medición y responden a frecuencia de una manera bastante efectiva.[9]
 
   ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_191235279.png)
  
-  Fig 5. Sensor de efecto Hall KY-003.[10]
+  Fig 5. Sensor de Efecto Hall KY-003.[10]
 
 
-* **Internet de las cosas (IoT):** Uno de los grandes sistemas de comunicación que permiten realizar procesos de automatización es el IoT o muy conocido como el internet de las cosas, es referido a los escenarios en los que la conectividad de red y la capacidad de cómputo se extienden a objetos o sensores de uso diario, reduciendo al mínimo la intervención humana. El internet de las cosas permite una conectividad omnipresente, la adopción generalizada de redes basadas en protocolo IP, la miniaturización y el surgimiento de la computación en la nube. Los modelos IoT utilizan diferentes modelos de conectividad, los cuales son cuatro principales,  Dispositivo- Dispositivo, Dispositivo a la nube, dispositivo a la puerta de enlace y el intercambio de datos al Back-end.[11]
+* **Internet de las cosas (IoT):** Uno de los grandes sistemas de comunicación que permiten realizar procesos de automatización es el IoT o muy conocido como el internet de las cosas, es referido a los escenarios en los que la conectividad de red y la capacidad de cómputo se extienden a objetos o sensores de uso diario, reduciendo al mínimo la intervención humana. El internet de las cosas permite una conectividad omnipresente, la adopción generalizada de redes basadas en protocolo IP, la miniaturización y el surgimiento de la computación en la nube. Los modelos IoT utilizan diferentes modelos de conectividad, los cuales son cuatro principales,  Dispositivo- Dispositivo, Dispositivo a la nube, Dispositivo a la puerta de enlace y el intercambio de datos al Back-end.[11]
 
   Se dice que el IoT es un tema importante que poco a poco está tomando fuerza en las implementaciones a nivel industrial de la tecnología, la cual encarna en una amplia gama de productos, sistemas y sensores en red, que aprovechan los avances en la potencia de cálculo, la miniaturización de los componentes electrónicos y las interconexiones de red.
 
@@ -76,12 +76,12 @@ A continuación se observa una tabla donde se expone el material necesario para 
 
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen4.png)
 
-Fig 8. Tabla de materiales.
+Fig 8. Tabla de Materiales.
 
 # Propuesta
-Se desea implementar el monitoreo de una planta eléctrica que genera un campo magnético a través de una bobina de tesla, pues este sistema es de cuidado puesto que se trabaja con alto voltaje y amperaje, alrededor de 50 voltios a la entrada y alrededor de 30.000 voltios a la salida de la bobina de tesla, que se ve reflejado cuando el aire se convierte conductor y se observa un pequeño rayo de plasma, es por esto que se pretende monitorear la temperatura a través de un sensor de temperatura LM35.
+Se desea implementar el monitoreo de una planta eléctrica que genera un campo magnético a través de una Bobina de Tesla, pues este sistema es de cuidado puesto que se trabaja con alto voltaje y amperaje, alrededor de 50 voltios a la entrada y alrededor de 30.000 voltios a la salida de la Bobina de Tesla, que se ve reflejado cuando el aire se convierte conductor y se observa un pequeño rayo de plasma, es por esto que se pretende monitorear la temperatura a través de un sensor de temperatura LM35.
 
-Por otro lado, se adhiere un sensor de efecto hall para determinar si el circuito se encuentra realmente encendido y se esta generando un campo magnético. Esto debido a que el campo magnético en exceso afecta a los seres humanos estimulando los nervios y músculos o afectar los procesos biológicos, por tanto es necesario determinar la intensidad del campo magnético a través de la medición de Teslas o Gauss y poder tener control tipo on-off de la planta. 
+Por otro lado, se adhiere un sensor de efecto hall para determinar si el circuito se encuentra realmente encendido y se esta generando un campo magnético. Esto debido a que el campo magnético en exceso afecta a los seres humanos estimulando los nervios y músculos o afecta los procesos biológicos, por tanto es necesario determinar la intensidad del campo magnético a través de la medición de Teslas o Gauss y poder tener control tipo on-off de la planta. 
 
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/imagen_2022-10-10_193410171.png)
 
@@ -99,13 +99,13 @@ Fig 10. Información mostrada en Ubidots.
 
 # Resultados
 
-En esta práctica de laboratorio en primer lugar se logró desarrollar una bobina de tesla, la cual funciona correctamente generando un campo magnético a su al rededor. Se pudo comprobar la presencia de este al encnderla y acercar un bobillo al campo magnético, donde se podia ver que este se encendia sin necesidad de conectarse. Al ser de bajo consumo este bombillo, cuando se acercaba al campo magnético, este se encendia. Otra forma en la que se comprobó esta presencia de campo fue al encender el oscioloscopio y acercarlo a la bobina, ya que este arrojaba una señal con la presencia de campo magnético. Igualmente con el sensor de Efecto Hall se midió este campo, el cual se podia percibir aproximadamente a un radio de 15cm. Tambien se pudo observar que al acercar un objeto metálico a la bobina se obtenia un rayo, lo cual indica que el aire se ioniza y por lo tanto se llega a un voltaje superior a los 30.000 Voltios, que es el momento en el cual se puede percibir este fenómeno. 
+En esta práctica de laboratorio en primer lugar se logró desarrollar una Bobina de Tesla, la cual funciona correctamente generando un campo magnético a su al rededor. Se pudo comprobar la presencia de este al encenderla y acercar un bombillo al campo magnético, donde se podia ver que este se encendia sin necesidad de conectarse. Al ser de bajo consumo este bombillo, cuando se acercaba al campo magnético, este se encendia. Otra forma en la que se comprobó esta presencia de campo fue al encender el oscioloscopio y acercarlo a la bobina, ya que este arrojaba una señal con la presencia de campo magnético. Igualmente con el sensor de Efecto Hall se midió este campo, el cual se podia percibir aproximadamente a un radio de 15cm. Tambien se pudo observar que al acercar un objeto metálico a la bobina se obtenia un rayo, lo cual indica que el aire se ioniza y por lo tanto se llega a un voltaje superior a los 30.000 Voltios, que es el momento en el cual se puede percibir este fenómeno. 
 
-Para encender y apagar esta planta se conectó un relé el cual se controla con el pin 2 de la tarjeta ESP32. En la programación de este
+Para encender y apagar esta planta se conectó un relé el cual se controla con el pin 2 de la tarjeta ESP32. Se apaga y se prende cada cierto tiempo para evitar que se caliente demasiado y tambien para tener un control del campo magnético. Este control de la planta se realiza por código desde el microcontrolador.
 
-El microcontrolador utilizado tambien recibe la señal del campomagenético con el sensor de efecto hall, y se mide la temperatura con un LM35. Ambos sensores tienen salida analógica, por lo tanto, su medición se recibe como una variación de voltaje que posteriormente se traduce a las unidades correspondientes. Para la lectura de los ADC hay que saber que esta tarjeta trabaja con una resolución de 12 bits, e igualmente su voltaje máximo de lectura es de 3.3V. Sabiendo esto se procede evaluar la lectura de los ADC para saber la magnitud leida de los sensores. 
+El microcontrolador utilizado tambien recibe la señal del campo magenético con el sensor de efecto hall, y se mide la temperatura con un LM35. Ambos sensores tienen salida analógica, por lo tanto, su medición se recibe como una variación de voltaje que posteriormente se traduce a las unidades correspondientes. Para la lectura de los ADC hay que saber que esta tarjeta trabaja con una resolución de 12 bits, e igualmente su voltaje máximo de lectura es de 3.3V. Sabiendo esto se procede evaluar la lectura de los ADC para saber la magnitud leida de los sensores. 
 
-Para el LM35 se sabe que la medición es de 10mV/°C, por lo tanto con el valor del ADC se convierte a una lectura de voktaje multiplicando su lectura por 3.3V y dividiendolo entre 4095 que es la resolución del ADC. Con el valor en voltaje se puede dividir entre 10mV para así obtener la cantidad de grados centígrados. Al dividir sobre 10mV es como multiplicar este valor por 100. La ecuación utilizada se muestra a continuación.
+Para el LM35 se sabe que la medición es de 10mV/°C, por lo tanto con el valor del ADC se convierte a una lectura de voltaje multiplicando su lectura por 3.3V y dividiendolo entre 4095 que es la resolución del ADC. Con el valor en voltaje se puede dividir entre 10mV para así obtener la cantidad de grados centígrados. Al dividir sobre 10mV es como multiplicar este valor por 100. La ecuación utilizada se muestra a continuación.
 
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/IM3.jpg)
 Fig 11. Ecuación LM35
@@ -113,9 +113,10 @@ Fig 11. Ecuación LM35
 Para la caracterización del sensor de Efecto Hall se toma la siguiente gráfica del datasheet, con la cual se encuentra la ecuación característica en función del voltaje para hallar la magnitud del campo magnético.
 
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/WhatsApp%20Image%202022-10-16%20at%2011.29.12%20AM.jpeg)
+
 Fig 12. Regresión Sensor de Efecto Hall. [14] 
 
-A partir de esta gráfica se toman 3 puntos y se grafican en excel para así tener la ecuación que describe su comportamiento. Esta ecuación obtenida se usa a partir de la lectura en voltaje obtenida por el ADC del sensor. Por lo tanto se aplica después de convertir el valor entregado por el ADC a voltios.
+A partir de esta gráfica se toman 3 puntos y se grafican en Excel para así tener la ecuación que describe su comportamiento. Esta ecuación obtenida se usa a partir de la lectura en voltaje obtenida por el ADC del sensor. Por lo tanto se aplica después de convertir el valor entregado por el ADC a voltios.
 
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen6.png)
 
@@ -127,7 +128,7 @@ Una vez se tienen los sensores caracterizados, se procede a realizar la conexió
 
 Fig 14. Configuración Ubidots ESP32.
 
-Para el envio de datos, en ubidots se deben crear las variables y luego se deben asignar a la ventana donde se quieren mostrar. Este mismo nombre de las variables es el cual se pone en su configuración de la tarjeta. Y luego al tener los valores a enviar, se asignan desde el microcontrolador a cada variable y luego se publican en Ubidos como se muestra a continuación:
+Para el envio de datos, en ubidots se deben crear las variables y luego se deben asignar a la ventana donde se quieren mostrar. Este mismo nombre de las variables es el cual se pone en su configuración de la tarjeta. Y luego al tener los valores a enviar, se asignan desde el microcontrolador a cada variable donde se publican en Ubidots como se muestra a continuación:
 
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen8.png)
 
@@ -139,9 +140,15 @@ En la siguiente figura se puede ver como se mandan los valores a Ubidots correct
 
 Fig 16. Interfaz Ubidots.
 
-ubidots recibir datos, semaforo y botones.
+Se pudo evidenciar que los datos se envian correctamente, pero que se debe medir la temperatura cuando el campo magnético está desactivado, ya que este campo afecta su medición. Por esta razón apenas se apaga la planta se toma la medición y no simultaneamente.
 
-telegram
+Para el envio de datos desde Ubidots al microcontrolador se utilizan tres botones, los cuales son utilizados para encender y apagar tres leds que corresponden a un semáforo. Así la persona encargada de la planta, puede encender estos bombillos y alertar a los trabajadores de la planta. Se crearon 3 botones en ubidots a los caules se les asignan las variables y los datos que deben enviar si estan encendidos o apagados. Para cada estado de los botones se debe utilizar un numero diferente entre botones tambien, ya que la tarjeta solo recibe valores, más no direcciona a donde van, ya que funciona como un puerto serial. Por lo tanto se utilizan números impares para apagar y numero pares para encender. En el código de la ESP se configura la acción deseada con la recepción de cada dígito. 
+
+Para la recepción de datos en el microconbtrolador se utiliza la siguiente función, la cual permite realizar una interrupción cda vez que se recibe un dato.
+
+![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen10.png)
+
+Finalmente se realiza una comunicación a Telegram
 
 
 # Conclusiones
