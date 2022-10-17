@@ -149,7 +149,7 @@ Para la recepción de datos en el microconbtrolador se utiliza la siguiente func
 
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen10.png)
 
-Finalmente se realiza una comunicación a Telegram. Para esto se utiliza otra ESP32 la cual se conecta de la misma forma a internet para el envio de mensajes a un chat de Telegram. Los mensajes se envian cada vez que el campo magnético supera la medición de 600 Gauss. El mensaje que se envía es el siguiente: "¡ALERTA!, campo electromagnetico elevado, por favor elejese de la zona. CORRIENDO".
+Finalmente se realiza una comunicación a Telegram. Para esto se utiliza otra ESP32 la cual se conecta de la misma forma a internet para el envio de mensajes a un chat de Telegram. Los mensajes se envian cada vez que el campo magnético supera la medición de 600 Gauss. El mensaje que se envía es el siguiente: "¡ALERTA!, campo electromagnetico elevado, por favor alejese de la zona. CORRIENDO".
 
 Este se envia cada vez que se manda un 1 digital desde un pin de la ESP conectada a Ubidots a esta segunda tarjeta, la cual realiza la lectura de un pin, así que cuando este está en alto, es por que se supera el campo permitido y se envía el mensaje. Para realizar esta comunicación entre Telegram y ESP se crea un bot con BotFather y se utiliza la libreria <UniversalTelegramBot.h>. Tambien para que el bot envie los mensajes debe conocer el ID del chat de Telegram. 
 
@@ -161,7 +161,17 @@ Fig 17. Mensajes Telegram.
 
 # Conclusiones
 
-En conclusión se puede ver que se logra el desarrollo de una planta con una bobina de Tesla la cual genera un campo magnético que permite leer 
+En conclusión se puede ver que se logra el desarrollo de una planta con una bobina de Tesla la cual genera un campo magnético que permite encender un bombillo al estar cerca de esta. Se comprueba que al tener la presencia del rayo, tenemos más de 30 mil voltios y que se logra ionizar el aire obteniendo el efecto que Tesla deseaba para tener energía de forma inalámbrica.
+
+Por otro lado se puede ver que se realiza la correcta caracterización de los sensores, para que estos muestren el valor adecuado de su lectura. Aunque no podemos decir que estos valores son exactos, debido a que no se realizan mediciones con dispositivos calibrados para confirmar estas magnitudes, pero si podemos decir que estan las lecturas en el rango esperado. 
+
+Tambien se logró la correcta conexión a Ubidots para recibir y enviar datos. En cuanto al envio de datos desde el microcontrolador, se evidencia que llegan a ubidots y se muestran correctamente en sus ventanas correspondientes. Igualmente para los botones se evidencia que con estos se puede controlar el encendido y apagado de cada una de los leds del semáforo. Esto lo puede realizar el usuario de la planta estando en cualquier lugar, ya que con solo entrar a ubidots con la cuenta y al tablero indicado, se puede acceder tanto a la visualización de mediciones como al control de los botones. 
+
+Para la conexión a Ubidots se logra conectar correctamente la ESP32 a la red WIFI para poder realizar el envio y recepción de los datos. Pudimos observar y realiar el control de una planta de energía utlizando el internet de las cosas, donde unicamente con el acceso a WIFI desde un dispositivo, se puede obtener el estado de la planta. Esto permite evidenciar que el internet de las cosas puede ser de gran utilidad debido al fácil acceso para los usuarios. Dando un panoráma bastante amplio para la aplicación de esta nueva tecnologia.
+
+Tambien se logra el envio de datos desde un microcontrolador a un chat de Telegram para así notificar a las personas que se encuentran cerca sobre el estado de la planta y si es peligroso estar cerca de esta. Esto permite tener una conexión directa, ya sea con los visitantes o trabajadores de la planta, siendo una comunicación masiva y bastante utilizada en la actuaidad.
+
+Con este proyecto se logra aplicar desde una conexión a una plataforma como Ubidots, hasta el envio de mensajes por telegram, evidenciando el alcance del Internet de las Cosas, y como este puede ser aplicado en diversas áreas. Se logra un proyecto bastanete completo cumpliendo con todos los objetivos de la práctica. 
 
 
 # Referencias
