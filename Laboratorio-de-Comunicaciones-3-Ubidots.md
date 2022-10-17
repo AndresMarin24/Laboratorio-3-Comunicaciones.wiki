@@ -155,7 +155,7 @@ Este se envia cada vez que se manda un 1 digital desde un pin de la ESP conectad
 
 En la siguiente figura se puede ver los mensajes enviados desde este bot a un usuario.
 
-
+![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/WhatsApp%20Image%202022-10-17%20at%2011.54.44%20AM.jpeg)
 Fig 17. Mensajes Telegram.
 
 
