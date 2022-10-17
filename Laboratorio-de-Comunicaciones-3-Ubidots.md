@@ -108,6 +108,7 @@ El microcontrolador utilizado tambien recibe la señal del campo magenético con
 Para el LM35 se sabe que la medición es de 10mV/°C, por lo tanto con el valor del ADC se convierte a una lectura de voltaje multiplicando su lectura por 3.3V y dividiendolo entre 4095 que es la resolución del ADC. Con el valor en voltaje se puede dividir entre 10mV para así obtener la cantidad de grados centígrados. Al dividir sobre 10mV es como multiplicar este valor por 100. La ecuación utilizada se muestra a continuación.
 
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/IM3.jpg)
+
 Fig 11. Ecuación LM35
 
 Para la caracterización del sensor de Efecto Hall se toma la siguiente gráfica del datasheet, con la cual se encuentra la ecuación característica en función del voltaje para hallar la magnitud del campo magnético.
@@ -142,16 +143,25 @@ Fig 16. Interfaz Ubidots.
 
 Se pudo evidenciar que los datos se envian correctamente, pero que se debe medir la temperatura cuando el campo magnético está desactivado, ya que este campo afecta su medición. Por esta razón apenas se apaga la planta se toma la medición y no simultaneamente.
 
-Para el envio de datos desde Ubidots al microcontrolador se utilizan tres botones, los cuales son utilizados para encender y apagar tres leds que corresponden a un semáforo. Así la persona encargada de la planta, puede encender estos bombillos y alertar a los trabajadores de la planta. Se crearon 3 botones en ubidots a los caules se les asignan las variables y los datos que deben enviar si estan encendidos o apagados. Para cada estado de los botones se debe utilizar un numero diferente entre botones tambien, ya que la tarjeta solo recibe valores, más no direcciona a donde van, ya que funciona como un puerto serial. Por lo tanto se utilizan números impares para apagar y numero pares para encender. En el código de la ESP se configura la acción deseada con la recepción de cada dígito. 
+Para el envio de datos desde Ubidots al microcontrolador se utilizan tres botones, los cuales son utilizados para encender y apagar tres leds que corresponden a un semáforo. Así la persona encargada de la planta, puede encender estos bombillos y alertar a los trabajadores de la planta. Se crearon 3 botones en ubidots a los cuales se les asignan las variables y los datos que deben enviar si estan encendidos o apagados. Para cada estado de los botones se debe utilizar un número diferente entre botones tambien, ya que la tarjeta solo recibe valores, más no direcciona a donde van, ya que funciona como un puerto serial. Por lo tanto se utilizan números impares para apagar y números pares para encender. En el código de la ESP se configura la acción deseada con la recepción de cada dígito. 
 
-Para la recepción de datos en el microconbtrolador se utiliza la siguiente función, la cual permite realizar una interrupción cda vez que se recibe un dato.
+Para la recepción de datos en el microconbtrolador se utiliza la siguiente función, la cual permite realizar una interrupción cada vez que se recibe un dato.
 
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen10.png)
 
-Finalmente se realiza una comunicación a Telegram
+Finalmente se realiza una comunicación a Telegram. Para esto se utiliza otra ESP32 la cual se conecta de la misma forma a internet para el envio de mensajes a un chat de Telegram. Los mensajes se envian cada vez que el campo magnético supera la medición de 600 Gauss. El mensaje que se envía es el siguiente: "¡ALERTA!, campo electromagnetico elevado, por favor elejese de la zona. CORRIENDO".
+
+Este se envia cada vez que se manda un 1 digital desde un pin de la ESP conectada a Ubidots a esta segunda tarjeta, la cual realiza la lectura de un pin, así que cuando este está en alto, es por que se supera el campo permitido y se envía el mensaje. Para realizar esta comunicación entre Telegram y ESP se crea un bot con BotFather y se utiliza la libreria <UniversalTelegramBot.h>. Tambien para que el bot envie los mensajes debe conocer el ID del chat de Telegram. 
+
+En la siguiente figura se puede ver los mensajes enviados desde este bot a un usuario.
+
+
+Fig 17. Mensajes Telegram.
 
 
 # Conclusiones
+
+En conclusión se puede ver que se logra el desarrollo de una planta con una bobina de Tesla la cual genera un campo magnético que permite leer 
 
 
 # Referencias
