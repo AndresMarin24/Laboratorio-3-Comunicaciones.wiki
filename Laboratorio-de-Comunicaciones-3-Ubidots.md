@@ -108,10 +108,16 @@ El microcontrolador utilizado tambien recibe la señal del campomagenético con 
 Para el LM35 se sabe que la medición es de 10mV/°C, por lo tanto con el valor del ADC se convierte a una lectura de voktaje multiplicando su lectura por 3.3V y dividiendolo entre 4095 que es la resolución del ADC. Con el valor en voltaje se puede dividir entre 10mV para así obtener la cantidad de grados centígrados. Al dividir sobre 10mV es como multiplicar este valor por 100. La ecuación utilizada se muestra a continuación.
 
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/IM3.jpg)
+Fig 11. Ecuación LM35
 
-
+Para la caracterización del sensor de Efecto Hall se toma la siguiente gráfica del datasheet, con la cual se encuentra la ecuación característica en función del voltaje para hallar la magnitud del campo magnético.
 
 ![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/WhatsApp%20Image%202022-10-16%20at%2011.29.12%20AM.jpeg)
+Fig 12. Regresión Sensor de Efecto Hall. [14] 
+
+A partir de esta gráfica se toman 3 puntos y se grafican en excel para así tener la ecuación que describe su comportamiento. Esta ecuación obtenida se usa a partir de la lectura en voltaje obtenida por el ADC del sensor. Por lo tanto se aplica después de convertir el valor entregado por el ADC a voltios.
+
+![](https://github.com/AndresMarin24/Laboratorio-3-Comunicaciones/blob/main/Imagenes/Imagen5.png)
 
 ubidots lectura de datos.
 
@@ -150,5 +156,5 @@ telegram
 
 [13]. Huawei. "IoT y el Impacto de la Transformación Digital - Comunidad Huawei Enterprise". Comunidad Huawei Enterprise. [https://forum.huawei.com/enterprise/es/iot-y-el-impacto-de-la-transformación-digital/thread/886273-100761](https://forum.huawei.com/enterprise/es/iot-y-el-impacto-de-la-transformaci%C3%B3n-digital/thread/886273-100761).
 
-
+[14] BCD. AH49E Datasheet (PDF) - BCD Semiconductor Manufacturing Limited. 2008. https://pdf1.alldatasheet.com/datasheet-pdf/view/240494/BCDSEMI/AH49E.html
 
